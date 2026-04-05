@@ -1,0 +1,24 @@
+# Binaries
+go-batch
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Environment variables
+.env
+
+# Data files
+*.csv
+upload_*
+
+# IDEs and Tools
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+test_million.csv
